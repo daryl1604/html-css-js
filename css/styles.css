@@ -1,0 +1,84 @@
+/* General body styles */
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+}
+
+/* Navbar brand hover effect */
+.navbar-brand:hover {
+  color: #ffeb3b !important;
+}
+
+/* Project card hover effect */
+.card:hover {
+  transform: translateY(-5px);
+  transition: 0.3s ease;
+  box-shadow: 0 8px 15px rgba(0,0,0,0.2);
+}
+
+.navbar {
+  padding-top: 1.5rem;   /* increase top padding */
+  padding-bottom: 1.5rem; /* increase bottom padding */
+  background-color: #003366 !important; /* keep dark blue */
+}
+
+
+/* Portfolio section background change */
+.portfolio-highlight {
+  background-color: #8fdae4 !important;
+  transition: background-color 0.5s ease;
+}
+
+/* Fix card size */
+.card {
+  display: flex;
+  flex-direction: column;
+  height: 500px; /* fixed height */
+}
+
+.card-body {
+  flex-grow: 1;
+}
+
+/* Fix image size */
+.card-img-top {
+  height: 200px;
+  object-fit: scale-down;
+}
+
+.card-body {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  height: 180px; /* fixed height or min-height */
+}
+
+/* font */
+body {
+  font-family: 'Montserrat', Arial, sans-serif;
+  line-height: 1.6;
+  font-weight: 400; /* normal weight for body text */
+  color: #222;      /* dark text for readability */
+}
+
+/* Make headings and important text bold */
+h1, h2, h3, h4, h5, h6, .card-title, .navbar-brand {
+  font-weight: 700; /* bold */
+}
+
+/*titles slightly less bold */
+.card-title {
+  font-weight: 600;
+  font-size: 1.25rem; /* slightly bigger */
+}
+
+/* Buttons bold text */
+.btn {
+  font-weight: 600;
+  text-transform: uppercase; /*makes button text uppercase */
+}
+
+/* Navbar brand hover color */
+.navbar-brand:hover {
+  color: #ffeb3b !important;
+}

@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Portfolio</title>
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- Navigation Bar -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+    <div class="container">
+      <a class="navbar-brand" href="#">My Portfolio</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <!-- Navigation Links -->
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="#portfolio">Portfolio</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Portfolio Section -->
+  <section id="portfolioSection" class="container my-5">
+    <div class="container">
+      <h2 class="text-center mb-5">My Projects</h2>
+      <div class="row g-4">
+
+        <!-- Project 1 -->
+        <div class="col-md-4">
+          <div class="card">    
+            <img src="images/project1.jpg" class="card-img-top" alt="Project 1">
+            <div class="card-body">
+              <h5 class="card-title project-title"><strong>Rental Database Microsoft Access</strong></h5>
+              <p class="card-text"> A rental database system developed as a project for an Information Management course, built to record, update, and delete transactions while managing customer and item records</p>
+              <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#project1Modal">Learn More</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 2 -->
+        <div class="col-md-4">
+          <div class="card">
+            <img src="images/project2.jpg" class="card-img-top" alt="Project 2">
+            <div class="card-body">
+              <h5 class="card-title project-title"><strong>SmartVault: Your Secure Delivery Partner</strong></h5>
+              <p class="card-text"> SmartVault is a secure delivery system project created to protect packages using a mobile app and hardware parcel box with PIN-based access for delivery riders. The project is currently in the design phase and is set for upcoming implementation.</p>
+              <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#project2Modal">Learn More</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 3 -->
+        <div class="col-md-4">
+          <div class="card">
+            <img src="images/project3-3.jpg" class="card-img-top" alt="Project 3">
+            <div class="card-body">
+              <h5 class="card-title project-title"><strong>Disaster Watch</strong></h5>
+              <p class="card-text"> Disaster Watch is a weather and disaster update app designed in Figma to provide timely alerts and information about weather conditions and natural disasters.</p>
+              <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#project3Modal">Learn More</button>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Modals -->
+<!-- Project 1 Modal -->
+<div class="modal fade" id="project1Modal" tabindex="-1" aria-labelledby="project1ModalLabel" aria-hidden="true">
+  <div class="modal-dialog modal-lg">
+    <div class="modal-content">
+      
+      <div class="modal-header">
+        <h5 class="modal-title" id="project1ModalLabel">Rental Database System</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+
+      <div class="modal-body">
+        <p>
+          <strong>This rental database system was developed as a complete platform for managing rental operations in an organized and efficient way. 
+          It stored customer profiles, item inventories, and rental transactions, ensuring all records were accurate and easy to access. 
+          The system supported adding, updating, and deleting records, while also providing quick search and filtering options for faster data retrieval. 
+          Designed using relational database principles, it demonstrated practical applications of SQL in real-world scenarios.</strong>
+        </p>
+
+      <img src="images/project1-1.jpg" class="img-fluid mb-3" alt="Rental Database Screenshot">
+        <h6><strong>How to Use the System:</h6></strong>
+        <ul>
+          <li><strong>Add Records:</strong> Enter new customers, items, or rental transactions into the database.</li>
+          <li><strong>Update Records:</strong> Modify existing details when changes occur, such as customer contact info or item status.</li>
+          <li><strong>Delete Records:</strong> Remove outdated or incorrect entries to keep the database clean.</li>
+          <li><strong>Search & Filter:</strong> Look up specific customers, items, or rentals using keywords or filters.</li>
+          <li><strong>View Availability:</strong> Check which items are currently available or rented out.</li>
+          <li><strong>Generate Reports:</strong> (If applicable) Create summaries of rental history or inventory status.</li>
+        </ul>
+      </div>
+
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+<!-- Project 2 Modal -->
+<div class="modal fade" id="project2Modal" tabindex="-1" aria-labelledby="project2ModalLabel" aria-hidden="true">
+  <div class="modal-dialog modal-lg">
+    <div class="modal-content">
+      
+      <div class="modal-header">
+        <h5 class="modal-title" id="project2ModalLabel">SmartVault: Your Secure Delivery Partner</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+
+      <div class="modal-body">
+        <p>
+          SmartVault is an integrated delivery security system composed of hardware (a secure parcel box) and software (a companion mobile application). 
+          This system is designed to solve common delivery challenges, particularly the risk of loss, theft, or damage to parcels left unattended. 
+          It is especially useful for smaller but higher-value packages that require secure handover, even when the recipient is not home.
+        </p>
+
+        <p>
+          The Version 1.0 Software Requirements Specification (SRS) focuses on the mobile application and its interaction with the SmartVault hardware unit. 
+          While the hardware requirements are acknowledged, they are outside the scope of the software specification.
+        </p>
+
+        <h6>Key Functions & Roles</h6>
+
+        <strong>For Users (Homeowners):</strong>
+        <ul>
+          <li><strong>Unlock Options:</strong> Remotely unlock via mobile app, or physically unlock using a manual key or keypad.</li>
+          <li><strong>PIN Generation:</strong> Create unique one-time PIN codes to share with delivery riders.</li>
+          <li><strong>Delivery Scheduling:</strong> Set and manage expected delivery times.</li>
+          <li><strong>Real-Time Monitoring:</strong> Receive live camera feeds, delivery logs, and security alerts.</li>
+          <li><strong>Support Access:</strong> Direct contact with support through the app.</li>
+        </ul>
+
+        <strong>For Delivery Riders:</strong>
+        <ul>
+          <li><strong>PIN-Based Access:</strong> Use a PIN provided by the User (via SMS) to open SmartVault via the keypad.</li>
+          <li><strong>Parcel Placement:</strong> Securely place the parcel inside the SmartVault.</li>
+          <li><strong>Delivery Confirmation:</strong> Send an SMS confirmation after delivery is complete.</li>
+          <li><strong>No App Access:</strong> Delivery Riders cannot use the SmartVault app or physical key.</li>
+        </ul>
+
+        <h6><strong>How It Works At a Glance:</h6></strong>
+        <ol>
+          <li><strong>User Prepares for Delivery:</strong> Generates a unique PIN code in the app and sends it to the delivery rider.</li>
+          <li><strong>Rider Delivers the Parcel:</strong> Enters the PIN on the SmartVault keypad to unlock it, places the parcel inside and locks the unit, then sends SMS confirmation to the User.</li>
+          <li><strong>User Receives Confirmation:</strong> Gets real-time notifications and can view the delivery log or live feed.</li>
+        </ol>
+      </div>
+
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+<!-- Project 3 Modal -->
+<div class="modal fade" id="project3Modal" tabindex="-1" aria-labelledby="project3ModalLabel" aria-hidden="true">
+  <div class="modal-dialog modal-lg">
+    <div class="modal-content">
+
+      <div class="modal-header">
+        <h5 class="modal-title" id="project3ModalLabel"><strong>Disaster Watch</strong></h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+
+      <div class="modal-body">
+        <p><strong>Disaster Watch</strong> is a conceptual app designed in Figma to keep users informed and prepared for weather events and natural disasters. The app offers four key modes to provide comprehensive, real-time information and foster community awareness:</p>
+      
+        <img src="images/project3.jpg" class="img-fluid mb-3" alt="Project 3 Screenshot">
+        <ul>
+          <li><strong>Disaster Alerts:</strong> Sends timely notifications about severe weather conditions, natural disasters, and emergencies in the user’s area.</li>
+          <li><strong>Community Updates:</strong> Allows users to share and view local information, such as road closures, relief efforts, or safety tips from nearby residents.</li>
+          <li><strong>Responsive Maps:</strong> Features interactive maps that display real-time weather patterns, disaster zones, and evacuation routes.</li>
+          <li><strong>Settings:</strong> Enables users to customize alert preferences, notification types, and location settings to suit their needs.</li>
+        </ul>
+
+        <p>Designed with user experience in mind, Disaster Watch aims to be a reliable source of crucial updates during critical situations, helping users stay safe and connected.</p>
+      </div>
+
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+
+  <!-- Contact Section -->
+  <section id="contact" class="py-5">
+    <div class="container">
+      <h2 class="text-center mb-4">Contact Me</h2>
+      <form id="contactForm">
+        <div class="mb-3">
+          <label for="name" class="form-label">Name</label>
+          <input type="text" class="form-control" id="name" required>
+        </div>
+
+        <div class="mb-3">
+          <label for="email" class="form-label">Email</label>
+          <input type="email" class="form-control" id="email" required>
+        </div>
+
+        <div class="mb-3">
+          <label for="message" class="form-label">Message</label>
+          <textarea class="form-control" id="message" rows="4" required></textarea>
+        </div>
+
+        <button type="submit" class="btn btn-primary">Send Message</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="text-center py-3 bg-dark text-light">
+    &copy; <span id="year"></span> My Portfolio
+  </footer>
+
+  <!-- Bootstrap & Custom JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/script.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+
+</body>
+</html>
